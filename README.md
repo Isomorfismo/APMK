@@ -121,13 +121,16 @@ The GIF generation code is fully included. It uses Matplotlib, NumPy and Pillow 
 - [`docs/ALGORITHM.md`](docs/ALGORITHM.md) — pipeline, microcluster statistics, Ward merge identity and implementation notes.
 - [`docs/GEOMETRIC_CERTIFICATE.md`](docs/GEOMETRIC_CERTIFICATE.md) — proof sketch, radius requirements and fallback semantics.
 - [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) — exact campaign commands, seeds and statistical units.
+- [`docs/es/README.md`](docs/es/README.md) — index of Spanish-language scientific documentation.
+- [`docs/implementation/benchmark-driver.md`](docs/implementation/benchmark-driver.md) — benchmark driver options and implementation details.
+- [`docs/research/statistical-revalidation.md`](docs/research/statistical-revalidation.md) — version-specific statistical revalidation note.
+- [`docs/research/benchmark-protocol-v1.md`](docs/research/benchmark-protocol-v1.md) — predeclared benchmark design and evaluation protocol.
 - [`docs/RESULTS.md`](docs/RESULTS.md) — concise English results and evidence limits.
-- [`docs/RESULTADOS_CIENTIFICOS_ES.md`](docs/RESULTADOS_CIENTIFICOS_ES.md) — detailed scientific results in Spanish.
-- [`docs/METODOS_Y_REPRODUCIBILIDAD_ES.md`](docs/METODOS_Y_REPRODUCIBILIDAD_ES.md) — methods in Spanish.
+- [`docs/es/scientific-results.md`](docs/es/scientific-results.md) — detailed scientific results in Spanish.
+- [`docs/es/methods-and-reproducibility.md`](docs/es/methods-and-reproducibility.md) — methods in Spanish.
 - [`docs/FAQ.md`](docs/FAQ.md) — concise answers for users and research assistants.
 - [`paper/main.tex`](paper/main.tex) — complementary LaTeX manuscript draft.
 - [`llms.txt`](llms.txt) — structured project index for AI-assisted discovery.
-- [`RELEASE_BUNDLE_CONTENTS.md`](RELEASE_BUNDLE_CONTENTS.md) — public/private artifact boundary and bundle inventory.
 
 ## Citation
 

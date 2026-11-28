@@ -29,6 +29,10 @@ recover non-convex `circles` structure and does not show a clear advantage on
 - `docs/ALGORITHM.md`: algorithm stages and sufficient statistics.
 - `docs/GEOMETRIC_CERTIFICATE.md`: derivation and verified inequality.
 - `docs/REPRODUCIBILITY.md`: exact benchmark campaign commands.
+- `docs/es/README.md`: index to Spanish-language documentation.
+- `docs/implementation/benchmark-driver.md`: benchmark driver and implementation details.
+- `docs/research/statistical-revalidation.md`: statistical version/revalidation caveat.
+- `docs/research/benchmark-protocol-v1.md`: prespecified benchmark protocol and evaluation design.
 - `docs/RESULTS.md`: measured results and statistical scope.
 - `docs/FAQ.md`: concise technical answers.
 - `paper/main.tex`: LaTeX research manuscript draft.

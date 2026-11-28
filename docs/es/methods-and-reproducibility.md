@@ -40,7 +40,7 @@ Los bloques A–D usaron una versión limpia del driver. Para ejecutar E se aña
 
 ## Entorno y privacidad
 
-La campaña usó Python 3.12 y el conjunto de dependencias bloqueado por el proyecto. El release público no conserva información de sistema operativo, hardware, usuario, host, rutas absolutas ni snapshots de entorno local. Para reproducir, utiliza el `uv.lock` del repositorio y los comandos exactos de [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
+La campaña usó Python 3.12 y el conjunto de dependencias bloqueado por el proyecto. El release público no conserva información de sistema operativo, hardware, usuario, host, rutas absolutas ni snapshots de entorno local. Para reproducir, utiliza el `uv.lock` del repositorio y los comandos exactos de [`REPRODUCIBILITY.md`](../REPRODUCIBILITY.md).
 
 ## Nota estadística abierta
 

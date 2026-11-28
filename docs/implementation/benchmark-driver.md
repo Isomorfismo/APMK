@@ -17,7 +17,7 @@ project/
 ├── apmk_final_adapter.py
 ├── test_apmk_final_benchmark.py
 ├── test_apmk_final_adapter.py
-└── APMK_FINAL_EVALUATION_PROTOCOL_v1.md
+└── ../research/benchmark-protocol-v1.md
 ```
 
 The adapter imports the real `apmk_step1.py`. It does not modify Step 1 or rely

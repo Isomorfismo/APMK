@@ -14,7 +14,7 @@ technical content.
 - `llms.txt` as a concise, human- and machine-readable project index.
 - `docs/ALGORITHM.md`, `docs/GEOMETRIC_CERTIFICATE.md`, `docs/RESULTS.md` and
   `docs/FAQ.md` with stable, topic-specific explanations.
-- GitHub topics listed in `GITHUB_TOPICS.txt`.
+- Repository topics configured as GitHub metadata; recommended values are listed below.
 - Aggregate CSVs, publication figures, animations and a LaTeX manuscript draft.
 - Exact terminology and explicit limitations to reduce ambiguous or inflated
   summaries by downstream systems.
@@ -42,9 +42,9 @@ technical content.
 
 ## Suggested repository topics
 
-Copy the one-topic-per-line values from `GITHUB_TOPICS.txt` into the GitHub
-repository's Topics field. Keep the canonical name as `APMK` and the expanded
-name as `Adaptive Progressive Microcluster K-Means`.
+Apply the following recommended topics in the repository's GitHub About → Topics settings. Keep them specific, lowercase, hyphenated, and within GitHub's topic limits:
+
+`clustering, k-means, micro-clustering, geometric-certificate, unsupervised-learning, machine-learning, ward-linkage, python, research-software, algorithm`
 
 ## Platform behavior and realistic expectations
 
