@@ -1,0 +1,295 @@
+dataset_id,method,n_candidates,n_feasible,n_selected,n_stored_cf_min,n_stored_cf_max,n_predicted_cf_min,n_predicted_cf_max,selected_threshold,has_feasible_selection,block_label,scenario,n_samples,n_features,n_clusters
+anisotropic_separated_n20000_d2_k32_seed1101,BIRCH-PredictCF-Ward,30,30,5,32,65,32,65,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1101,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,65,32,65,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1101,BIRCH-native,30,30,5,32,65,32,65,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1102,BIRCH-PredictCF-Ward,30,30,5,32,64,32,64,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1102,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,64,32,64,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1102,BIRCH-native,30,30,5,32,64,32,64,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1103,BIRCH-PredictCF-Ward,30,30,5,32,70,32,70,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1103,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,70,32,70,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1103,BIRCH-native,30,30,5,32,70,32,70,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1104,BIRCH-PredictCF-Ward,30,30,5,32,79,32,79,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1104,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,79,32,79,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1104,BIRCH-native,30,30,5,32,79,32,79,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1105,BIRCH-PredictCF-Ward,30,30,5,32,88,32,88,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1105,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,88,32,88,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1105,BIRCH-native,30,30,5,32,88,32,88,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1106,BIRCH-PredictCF-Ward,30,30,5,32,69,32,69,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1106,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,69,32,69,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1106,BIRCH-native,30,30,5,32,69,32,69,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1107,BIRCH-PredictCF-Ward,30,30,5,32,67,32,67,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1107,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,67,32,67,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1107,BIRCH-native,30,30,5,32,67,32,67,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1108,BIRCH-PredictCF-Ward,30,30,5,32,65,32,65,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1108,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,65,32,65,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1108,BIRCH-native,30,30,5,32,65,32,65,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1109,BIRCH-PredictCF-Ward,30,30,5,32,65,32,65,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1109,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,65,32,65,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1109,BIRCH-native,30,30,5,32,65,32,65,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1110,BIRCH-PredictCF-Ward,30,30,5,32,70,32,70,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1110,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,70,32,70,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k32_seed1110,BIRCH-native,30,30,5,32,70,32,70,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,32
+anisotropic_separated_n20000_d2_k8_seed1101,BIRCH-PredictCF-Ward,30,30,5,8,17,8,17,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1101,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,17,8,17,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1101,BIRCH-native,30,30,5,8,17,8,17,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1102,BIRCH-PredictCF-Ward,30,30,5,8,13,8,13,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1102,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,13,8,13,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1102,BIRCH-native,30,30,5,8,13,8,13,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1103,BIRCH-PredictCF-Ward,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1103,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1103,BIRCH-native,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1104,BIRCH-PredictCF-Ward,30,30,5,8,17,8,17,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1104,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,17,8,17,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1104,BIRCH-native,30,30,5,8,17,8,17,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1105,BIRCH-PredictCF-Ward,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1105,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1105,BIRCH-native,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1106,BIRCH-PredictCF-Ward,30,30,5,8,17,8,17,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1106,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,17,8,17,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1106,BIRCH-native,30,30,5,8,17,8,17,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1107,BIRCH-PredictCF-Ward,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1107,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1107,BIRCH-native,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1108,BIRCH-PredictCF-Ward,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1108,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1108,BIRCH-native,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1109,BIRCH-PredictCF-Ward,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1109,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1109,BIRCH-native,30,30,5,8,16,8,16,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1110,BIRCH-PredictCF-Ward,30,30,5,8,18,8,18,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1110,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,18,8,18,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+anisotropic_separated_n20000_d2_k8_seed1110,BIRCH-native,30,30,5,8,18,8,18,0.75,True,A · Principal 2D,anisotropic_separated,20000,2,8
+circles_n20000_d2_k2_seed3101,BIRCH-PredictCF-Ward,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3101,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3101,BIRCH-native,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3102,BIRCH-PredictCF-Ward,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3102,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3102,BIRCH-native,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3103,BIRCH-PredictCF-Ward,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3103,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3103,BIRCH-native,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3104,BIRCH-PredictCF-Ward,30,10,5,1,3,1,3,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3104,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,3,1,3,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3104,BIRCH-native,30,10,5,1,3,1,3,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3105,BIRCH-PredictCF-Ward,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3105,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+circles_n20000_d2_k2_seed3105,BIRCH-native,30,10,5,1,4,1,4,0.75,True,C · Controles no convexos,circles,20000,2,2
+moons_n20000_d2_k2_seed3101,BIRCH-PredictCF-Ward,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3101,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3101,BIRCH-native,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3102,BIRCH-PredictCF-Ward,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3102,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3102,BIRCH-native,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3103,BIRCH-PredictCF-Ward,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3103,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3103,BIRCH-native,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3104,BIRCH-PredictCF-Ward,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3104,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3104,BIRCH-native,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3105,BIRCH-PredictCF-Ward,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3105,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+moons_n20000_d2_k2_seed3105,BIRCH-native,30,10,5,1,2,1,2,0.75,True,C · Controles no convexos,moons,20000,2,2
+real_covertype_100k,BIRCH-PredictCF-Ward,30,0,0,1,1,1,1,,False,E · Datasets reales,covertype_100k,100000,54,7
+real_covertype_100k,BIRCH-PredictCF-Ward-Lloyd,30,0,0,1,1,1,1,,False,E · Datasets reales,covertype_100k,100000,54,7
+real_covertype_100k,BIRCH-native,30,0,0,1,1,1,1,,False,E · Datasets reales,covertype_100k,100000,54,7
+real_digits,BIRCH-PredictCF-Ward,30,5,5,1,40,1,40,0.75,True,E · Datasets reales,digits,1797,64,10
+real_digits,BIRCH-PredictCF-Ward-Lloyd,30,5,5,1,40,1,40,0.75,True,E · Datasets reales,digits,1797,64,10
+real_digits,BIRCH-native,30,5,5,1,40,1,40,0.75,True,E · Datasets reales,digits,1797,64,10
+real_letter,BIRCH-PredictCF-Ward,30,5,5,1,28,1,28,0.75,True,E · Datasets reales,letter,20000,16,26
+real_letter,BIRCH-PredictCF-Ward-Lloyd,30,5,5,1,28,1,28,0.75,True,E · Datasets reales,letter,20000,16,26
+real_letter,BIRCH-native,30,5,5,1,28,1,28,0.75,True,E · Datasets reales,letter,20000,16,26
+real_pendigits,BIRCH-PredictCF-Ward,30,5,5,1,11,1,11,0.75,True,E · Datasets reales,pendigits,10992,16,10
+real_pendigits,BIRCH-PredictCF-Ward-Lloyd,30,5,5,1,11,1,11,0.75,True,E · Datasets reales,pendigits,10992,16,10
+real_pendigits,BIRCH-native,30,5,5,1,11,1,11,0.75,True,E · Datasets reales,pendigits,10992,16,10
+real_wine,BIRCH-PredictCF-Ward,30,5,5,1,8,1,8,0.75,True,E · Datasets reales,wine,178,13,3
+real_wine,BIRCH-PredictCF-Ward-Lloyd,30,5,5,1,8,1,8,0.75,True,E · Datasets reales,wine,178,13,3
+real_wine,BIRCH-native,30,5,5,1,8,1,8,0.75,True,E · Datasets reales,wine,178,13,3
+spherical_overlapping_n20000_d10_k32_seed2101,BIRCH-PredictCF-Ward,30,10,5,7,2406,7,2406,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2101,BIRCH-PredictCF-Ward-Lloyd,30,10,5,7,2406,7,2406,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2101,BIRCH-native,30,10,5,7,2406,7,2406,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2102,BIRCH-PredictCF-Ward,30,10,5,6,2421,6,2421,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2102,BIRCH-PredictCF-Ward-Lloyd,30,10,5,6,2421,6,2421,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2102,BIRCH-native,30,10,5,6,2421,6,2421,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2103,BIRCH-PredictCF-Ward,30,10,5,15,2366,15,2366,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2103,BIRCH-PredictCF-Ward-Lloyd,30,10,5,15,2366,15,2366,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2103,BIRCH-native,30,10,5,15,2366,15,2366,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2104,BIRCH-PredictCF-Ward,30,5,5,1,2321,1,2321,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2104,BIRCH-PredictCF-Ward-Lloyd,30,5,5,1,2321,1,2321,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2104,BIRCH-native,30,5,5,1,2321,1,2321,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2105,BIRCH-PredictCF-Ward,30,10,5,12,2283,12,2283,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2105,BIRCH-PredictCF-Ward-Lloyd,30,10,5,12,2283,12,2283,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k32_seed2105,BIRCH-native,30,10,5,12,2283,12,2283,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,32
+spherical_overlapping_n20000_d10_k8_seed2101,BIRCH-PredictCF-Ward,30,5,5,1,912,1,912,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2101,BIRCH-PredictCF-Ward-Lloyd,30,5,5,1,912,1,912,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2101,BIRCH-native,30,5,5,1,912,1,912,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2102,BIRCH-PredictCF-Ward,30,5,5,1,961,1,961,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2102,BIRCH-PredictCF-Ward-Lloyd,30,5,5,1,961,1,961,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2102,BIRCH-native,30,5,5,1,961,1,961,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2103,BIRCH-PredictCF-Ward,30,5,5,1,897,1,897,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2103,BIRCH-PredictCF-Ward-Lloyd,30,5,5,1,897,1,897,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2103,BIRCH-native,30,5,5,1,897,1,897,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2104,BIRCH-PredictCF-Ward,30,5,5,1,952,1,952,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2104,BIRCH-PredictCF-Ward-Lloyd,30,5,5,1,952,1,952,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2104,BIRCH-native,30,5,5,1,952,1,952,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2105,BIRCH-PredictCF-Ward,30,10,5,1,805,1,805,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2105,BIRCH-PredictCF-Ward-Lloyd,30,10,5,1,805,1,805,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d10_k8_seed2105,BIRCH-native,30,10,5,1,805,1,805,1.0,True,B · Dimensionalidad 10D,spherical_overlapping,20000,10,8
+spherical_overlapping_n20000_d2_k32_seed1101,BIRCH-PredictCF-Ward,30,20,5,31,200,31,200,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1101,BIRCH-PredictCF-Ward-Lloyd,30,20,5,31,200,31,200,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1101,BIRCH-native,30,20,5,31,200,31,200,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1102,BIRCH-PredictCF-Ward,30,20,5,31,196,31,196,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1102,BIRCH-PredictCF-Ward-Lloyd,30,20,5,31,196,31,196,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1102,BIRCH-native,30,20,5,31,196,31,196,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1103,BIRCH-PredictCF-Ward,30,20,5,31,191,31,191,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1103,BIRCH-PredictCF-Ward-Lloyd,30,20,5,31,191,31,191,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1103,BIRCH-native,30,20,5,31,191,31,191,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1104,BIRCH-PredictCF-Ward,30,20,5,31,195,31,195,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1104,BIRCH-PredictCF-Ward-Lloyd,30,20,5,31,195,31,195,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1104,BIRCH-native,30,20,5,31,195,31,195,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1105,BIRCH-PredictCF-Ward,30,20,5,31,174,31,174,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1105,BIRCH-PredictCF-Ward-Lloyd,30,20,5,31,174,31,174,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1105,BIRCH-native,30,20,5,31,174,31,174,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1106,BIRCH-PredictCF-Ward,30,25,5,31,169,31,169,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1106,BIRCH-PredictCF-Ward-Lloyd,30,25,5,31,169,31,169,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1106,BIRCH-native,30,25,5,31,169,31,169,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1107,BIRCH-PredictCF-Ward,30,25,5,31,185,31,185,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1107,BIRCH-PredictCF-Ward-Lloyd,30,25,5,31,185,31,185,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1107,BIRCH-native,30,25,5,31,185,31,185,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1108,BIRCH-PredictCF-Ward,30,25,5,31,199,31,199,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1108,BIRCH-PredictCF-Ward-Lloyd,30,25,5,31,199,31,199,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1108,BIRCH-native,30,25,5,31,199,31,199,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1109,BIRCH-PredictCF-Ward,30,20,5,29,189,29,189,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1109,BIRCH-PredictCF-Ward-Lloyd,30,20,5,29,189,29,189,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1109,BIRCH-native,30,20,5,29,189,29,189,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1110,BIRCH-PredictCF-Ward,30,15,5,30,182,30,182,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1110,BIRCH-PredictCF-Ward-Lloyd,30,15,5,30,182,30,182,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k32_seed1110,BIRCH-native,30,15,5,30,182,30,182,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,32
+spherical_overlapping_n20000_d2_k8_seed1101,BIRCH-PredictCF-Ward,30,20,5,6,34,6,34,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1101,BIRCH-PredictCF-Ward-Lloyd,30,20,5,6,34,6,34,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1101,BIRCH-native,30,20,5,6,34,6,34,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1102,BIRCH-PredictCF-Ward,30,20,5,7,41,7,41,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1102,BIRCH-PredictCF-Ward-Lloyd,30,20,5,7,41,7,41,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1102,BIRCH-native,30,20,5,7,41,7,41,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1103,BIRCH-PredictCF-Ward,30,25,5,7,35,7,35,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1103,BIRCH-PredictCF-Ward-Lloyd,30,25,5,7,35,7,35,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1103,BIRCH-native,30,25,5,7,35,7,35,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1104,BIRCH-PredictCF-Ward,30,20,5,7,40,7,40,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1104,BIRCH-PredictCF-Ward-Lloyd,30,20,5,7,40,7,40,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1104,BIRCH-native,30,20,5,7,40,7,40,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1105,BIRCH-PredictCF-Ward,30,20,5,6,38,6,38,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1105,BIRCH-PredictCF-Ward-Lloyd,30,20,5,6,38,6,38,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1105,BIRCH-native,30,20,5,6,38,6,38,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1106,BIRCH-PredictCF-Ward,30,20,5,6,35,6,35,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1106,BIRCH-PredictCF-Ward-Lloyd,30,20,5,6,35,6,35,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1106,BIRCH-native,30,20,5,6,35,6,35,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1107,BIRCH-PredictCF-Ward,30,15,5,7,32,7,32,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1107,BIRCH-PredictCF-Ward-Lloyd,30,15,5,7,32,7,32,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1107,BIRCH-native,30,15,5,7,32,7,32,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1108,BIRCH-PredictCF-Ward,30,30,5,8,32,8,32,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1108,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,32,8,32,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1108,BIRCH-native,30,30,5,8,32,8,32,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1109,BIRCH-PredictCF-Ward,30,25,5,6,31,6,31,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1109,BIRCH-PredictCF-Ward-Lloyd,30,25,5,6,31,6,31,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1109,BIRCH-native,30,25,5,6,31,6,31,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1110,BIRCH-PredictCF-Ward,30,20,5,7,35,7,35,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1110,BIRCH-PredictCF-Ward-Lloyd,30,20,5,7,35,7,35,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_overlapping_n20000_d2_k8_seed1110,BIRCH-native,30,20,5,7,35,7,35,0.75,True,A · Principal 2D,spherical_overlapping,20000,2,8
+spherical_separated_n100000_d2_k32_seed4101,BIRCH-PredictCF-Ward,30,30,5,32,198,32,198,0.75,True,D · Escala 100k,spherical_separated,100000,2,32
+spherical_separated_n100000_d2_k32_seed4101,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,198,32,198,0.75,True,D · Escala 100k,spherical_separated,100000,2,32
+spherical_separated_n100000_d2_k32_seed4101,BIRCH-native,30,30,5,32,198,32,198,0.75,True,D · Escala 100k,spherical_separated,100000,2,32
+spherical_separated_n100000_d2_k32_seed4102,BIRCH-PredictCF-Ward,30,30,5,32,189,32,189,0.75,True,D · Escala 100k,spherical_separated,100000,2,32
+spherical_separated_n100000_d2_k32_seed4102,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,189,32,189,0.75,True,D · Escala 100k,spherical_separated,100000,2,32
+spherical_separated_n100000_d2_k32_seed4102,BIRCH-native,30,30,5,32,189,32,189,0.75,True,D · Escala 100k,spherical_separated,100000,2,32
+spherical_separated_n100000_d2_k32_seed4103,BIRCH-PredictCF-Ward,30,30,5,32,174,32,174,0.75,True,D · Escala 100k,spherical_separated,100000,2,32
+spherical_separated_n100000_d2_k32_seed4103,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,174,32,174,0.75,True,D · Escala 100k,spherical_separated,100000,2,32
+spherical_separated_n100000_d2_k32_seed4103,BIRCH-native,30,30,5,32,174,32,174,0.75,True,D · Escala 100k,spherical_separated,100000,2,32
+spherical_separated_n20000_d10_k32_seed2101,BIRCH-PredictCF-Ward,30,15,5,30,2210,30,2210,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2101,BIRCH-PredictCF-Ward-Lloyd,30,15,5,30,2210,30,2210,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2101,BIRCH-native,30,15,5,30,2210,30,2210,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2102,BIRCH-PredictCF-Ward,30,20,5,29,2213,29,2213,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2102,BIRCH-PredictCF-Ward-Lloyd,30,20,5,29,2213,29,2213,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2102,BIRCH-native,30,20,5,29,2213,29,2213,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2103,BIRCH-PredictCF-Ward,30,15,5,31,2226,31,2226,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2103,BIRCH-PredictCF-Ward-Lloyd,30,15,5,31,2226,31,2226,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2103,BIRCH-native,30,15,5,31,2226,31,2226,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2104,BIRCH-PredictCF-Ward,30,20,5,28,2302,28,2302,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2104,BIRCH-PredictCF-Ward-Lloyd,30,20,5,28,2302,28,2302,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2104,BIRCH-native,30,20,5,28,2302,28,2302,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2105,BIRCH-PredictCF-Ward,30,15,5,31,2198,31,2198,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2105,BIRCH-PredictCF-Ward-Lloyd,30,15,5,31,2198,31,2198,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k32_seed2105,BIRCH-native,30,15,5,31,2198,31,2198,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,32
+spherical_separated_n20000_d10_k8_seed2101,BIRCH-PredictCF-Ward,30,20,5,6,1027,6,1027,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2101,BIRCH-PredictCF-Ward-Lloyd,30,20,5,6,1027,6,1027,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2101,BIRCH-native,30,20,5,6,1027,6,1027,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2102,BIRCH-PredictCF-Ward,30,15,5,7,971,7,971,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2102,BIRCH-PredictCF-Ward-Lloyd,30,15,5,7,971,7,971,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2102,BIRCH-native,30,15,5,7,971,7,971,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2103,BIRCH-PredictCF-Ward,30,15,5,6,1002,6,1002,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2103,BIRCH-PredictCF-Ward-Lloyd,30,15,5,6,1002,6,1002,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2103,BIRCH-native,30,15,5,6,1002,6,1002,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2104,BIRCH-PredictCF-Ward,30,15,5,6,935,6,935,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2104,BIRCH-PredictCF-Ward-Lloyd,30,15,5,6,935,6,935,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2104,BIRCH-native,30,15,5,6,935,6,935,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2105,BIRCH-PredictCF-Ward,30,20,5,7,932,7,932,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2105,BIRCH-PredictCF-Ward-Lloyd,30,20,5,7,932,7,932,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d10_k8_seed2105,BIRCH-native,30,20,5,7,932,7,932,1.0,True,B · Dimensionalidad 10D,spherical_separated,20000,10,8
+spherical_separated_n20000_d2_k32_seed1101,BIRCH-PredictCF-Ward,30,30,5,32,181,32,181,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1101,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,181,32,181,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1101,BIRCH-native,30,30,5,32,181,32,181,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1102,BIRCH-PredictCF-Ward,30,30,5,32,182,32,182,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1102,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,182,32,182,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1102,BIRCH-native,30,30,5,32,182,32,182,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1103,BIRCH-PredictCF-Ward,30,30,5,32,183,32,183,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1103,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,183,32,183,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1103,BIRCH-native,30,30,5,32,183,32,183,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1104,BIRCH-PredictCF-Ward,30,30,5,32,183,32,183,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1104,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,183,32,183,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1104,BIRCH-native,30,30,5,32,183,32,183,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1105,BIRCH-PredictCF-Ward,30,30,5,32,170,32,170,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1105,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,170,32,170,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1105,BIRCH-native,30,30,5,32,170,32,170,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1106,BIRCH-PredictCF-Ward,30,30,5,32,172,32,172,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1106,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,172,32,172,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1106,BIRCH-native,30,30,5,32,172,32,172,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1107,BIRCH-PredictCF-Ward,30,30,5,32,180,32,180,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1107,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,180,32,180,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1107,BIRCH-native,30,30,5,32,180,32,180,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1108,BIRCH-PredictCF-Ward,30,30,5,32,201,32,201,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1108,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,201,32,201,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1108,BIRCH-native,30,30,5,32,201,32,201,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1109,BIRCH-PredictCF-Ward,30,30,5,32,201,32,201,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1109,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,201,32,201,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1109,BIRCH-native,30,30,5,32,201,32,201,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1110,BIRCH-PredictCF-Ward,30,30,5,32,177,32,177,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1110,BIRCH-PredictCF-Ward-Lloyd,30,30,5,32,177,32,177,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k32_seed1110,BIRCH-native,30,30,5,32,177,32,177,0.75,True,A · Principal 2D,spherical_separated,20000,2,32
+spherical_separated_n20000_d2_k8_seed1101,BIRCH-PredictCF-Ward,30,30,5,8,36,8,36,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1101,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,36,8,36,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1101,BIRCH-native,30,30,5,8,36,8,36,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1102,BIRCH-PredictCF-Ward,30,30,5,8,40,8,40,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1102,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,40,8,40,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1102,BIRCH-native,30,30,5,8,40,8,40,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1103,BIRCH-PredictCF-Ward,30,30,5,8,43,8,43,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1103,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,43,8,43,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1103,BIRCH-native,30,30,5,8,43,8,43,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1104,BIRCH-PredictCF-Ward,30,30,5,8,41,8,41,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1104,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,41,8,41,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1104,BIRCH-native,30,30,5,8,41,8,41,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1105,BIRCH-PredictCF-Ward,30,30,5,8,37,8,37,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1105,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,37,8,37,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1105,BIRCH-native,30,30,5,8,37,8,37,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1106,BIRCH-PredictCF-Ward,30,30,5,8,40,8,40,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1106,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,40,8,40,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1106,BIRCH-native,30,30,5,8,40,8,40,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1107,BIRCH-PredictCF-Ward,30,30,5,8,36,8,36,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1107,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,36,8,36,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1107,BIRCH-native,30,30,5,8,36,8,36,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1108,BIRCH-PredictCF-Ward,30,30,5,8,33,8,33,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1108,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,33,8,33,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1108,BIRCH-native,30,30,5,8,33,8,33,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1109,BIRCH-PredictCF-Ward,30,30,5,8,39,8,39,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1109,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,39,8,39,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1109,BIRCH-native,30,30,5,8,39,8,39,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1110,BIRCH-PredictCF-Ward,30,30,5,8,41,8,41,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1110,BIRCH-PredictCF-Ward-Lloyd,30,30,5,8,41,8,41,0.75,True,A · Principal 2D,spherical_separated,20000,2,8
+spherical_separated_n20000_d2_k8_seed1110,BIRCH-native,30,30,5,8,41,8,41,0.75,True,A · Principal 2D,spherical_separated,20000,2,8

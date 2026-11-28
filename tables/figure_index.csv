@@ -1,0 +1,8 @@
+figure,description
+fig1_confirmatory_quality_runtime,Confirmatory main condition: ARI median and end-to-end time for all 14 methods.
+fig2_main_overlapping_k32_quality_time,Main 2D overlapping case K=32: selected methods quality–time scatter.
+fig3_adaptive_efficiency_by_block,Adaptive certificate: distance pruning versus end-to-end speedup across blocks.
+fig4_nonconvex_controls,Moons and circles controls: median ARI for selected methods.
+fig5_real_datasets_ari,"Real-data ARI heatmap; five fixed datasets, median across five run seeds."
+fig6_dimensionality_10d_overlap_k32,10D overlapping Gaussian case K=32: selected-method quality–time scatter.
+fig7_scale_100k,100k-point scale block: ARI and end-to-end time.

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and local settings
+.venv/
+venv/
+.env
+
+# Experiment outputs and downloaded datasets
+results/
+data_cache/
+*.log
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Private local benchmark artifacts
+/results.zip
+/data_cache/
+/environment.txt
+/environment.json
+/machine_info.json
+/system_info.txt
+/hardware_inventory.txt
+
+# Private local benchmark artifacts
+/results.zip
+/data_cache/
+/environment.txt
+/environment.json
+/machine_info.json
+/system_info.txt
+/hardware_inventory.txt

@@ -1,0 +1,170 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage[numbers]{natbib}
+\usepackage{caption}
+\usepackage{enumitem}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,pdftitle={APMK: Adaptive Progressive Microcluster K-Means},pdfauthor={Isomorfismo},pdfsubject={Geometric assignment certificate and reproducible clustering benchmark}}
+\graphicspath{{../figures/}}
+\title{APMK: Adaptive Progressive Microcluster K-Means\\\large A Geometric Certificate for Safe Microcluster Assignment Skipping}
+\author{Isomorfismo\\\small Research software release: v0.1.0-alpha}
+\date{26 November 2026}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We describe APMK (Adaptive Progressive Microcluster K-Means), a K-means-family research pipeline that uses compact microcluster summaries, Ward-style variance aggregation, Lloyd refinement, and an optional adaptive assignment path. The adaptive path uses a sufficient geometric condition to certify that every point in a microcluster remains closer to its current centre than to any competing centre. Certified microclusters can skip selected point-level distance evaluations; uncertified microclusters require exact fallback. A benchmark campaign compared 14 configurations over 98 datasets and produced 6,860 method-run records. In the prespecified confirmatory condition (ten independent separated spherical Gaussian datasets, $N=20{,}000$, $d=2$, $K=32$), APMK-Lloyd with microcluster ratio 2 tied KMeans with ten initializations on observed ARI and achieved a median paired end-to-end speedup of 2.0784. The time contrast remained significant after Holm correction ($p_{\mathrm{adj}}=0.007812$), while the ARI contrast was a tie ($p=1$). Adaptive refinement matched its paired Lloyd diagnostic reference in 980/980 comparisons, although distance-operation savings did not translate uniformly into end-to-end speedups. Non-convex controls and real-data results delimit the method's scope. We release the mathematical explanation, reference certificate implementation, aggregate benchmark tables, animations, and reproducibility instructions as an alpha research artifact.
+\end{abstract}
+
+\paragraph{Keywords.} clustering; K-means; microclusters; Ward aggregation; Lloyd refinement; geometric certificate; adaptive assignment.
+
+\section{Introduction}
+K-means is an established centre-based clustering procedure whose assignment phase compares observations with candidate centres. Lloyd-style iteration alternates assignments and centre updates
+\citep{lloyd1982}. Hierarchical variance criteria such as Ward's method provide a principled way to aggregate groups while tracking changes in within-cluster dispersion \citep{ward1963}. Microcluster summaries, including count, linear sum and squared dispersion, are central to scalable clustering systems such as BIRCH \citep{zhang1996}.
+
+APMK combines these familiar ingredients in a progressive microcluster pipeline. Its adaptive refinement path is based on a conservative geometric certificate: when the centroid of a microcluster has enough distance advantage over every competing centre to absorb the worst-case displacement of any member within a radius bound, the entire microcluster's assignment is known without re-evaluating every member.
+
+This work is a research-software and empirical release, not a claim that APMK is universally superior to K-means or to clustering methods designed for non-convex geometry. The main result is condition-specific and concerns end-to-end time at matched observed ARI in one prespecified synthetic condition.
+
+\section{Microcluster representation}
+A microcluster is represented by
+\begin{equation}
+G_i=(n_i,\mu_i,SSE_i,R_i),
+\end{equation}
+where $n_i$ is the number of observations, $\mu_i$ is the centroid,
+\begin{equation}
+SSE_i=\sum_{x\in G_i}\lVert x-\mu_i\rVert^2,
+\end{equation}
+and $R_i$ is a valid upper bound on the distance of every member from $\mu_i$.
+
+For any candidate centre $c$, expanding the squared norm and using $\sum_{x\in G_i}(x-\mu_i)=0$ gives
+\begin{equation}
+\sum_{x\in G_i}\lVert x-c\rVert^2
+=SSE_i+n_i\lVert\mu_i-c\rVert^2.
+\label{eq:cf_identity}
+\end{equation}
+Thus the total squared-distance contribution can be evaluated from sufficient statistics. A conservative radius bound is $R_i=\sqrt{SSE_i}$, because each non-negative summand in $SSE_i$ is no greater than the sum. This bound may be loose but remains valid. The certificate requires a true upper bound; an underestimated radius invalidates its guarantee.
+
+\section{Ward-style aggregation and Lloyd refinement}
+For microclusters $A$ and $B$, the merged count and centroid are
+\begin{align}
+n_{AB}&=n_A+n_B,\\
+\mu_{AB}&=\frac{n_A\mu_A+n_B\mu_B}{n_A+n_B}.
+\end{align}
+The merged within-cluster sum of squares is
+\begin{equation}
+SSE_{AB}=SSE_A+SSE_B+
+\frac{n_An_B}{n_A+n_B}\lVert\mu_A-\mu_B\rVert^2.
+\label{eq:ward_merge}
+\end{equation}
+Equation~\eqref{eq:ward_merge} expresses the variance increase using the microcluster sufficient statistics. It is the standard weighted Ward bookkeeping identity, not a new claim of this release. After aggregation to the requested target number of clusters, the Lloyd-refined variant iterates centre-based assignments and updates.
+
+\section{Adaptive geometric certificate}
+Let microcluster $G_i$ have centroid $\mu_i$ and valid radius upper bound $R_i$. Let $c_a$ be its current assigned centre, and let $c_j$ be any competing centre.
+
+\begin{theorem}[Sufficient assignment certificate]
+If, for every $j\ne a$,
+\begin{equation}
+\lVert\mu_i-c_j\rVert^2-\lVert\mu_i-c_a\rVert^2
+>2R_i\lVert c_j-c_a\rVert,
+\label{eq:certificate}
+\end{equation}
+then every point $x\in G_i$ is strictly closer to $c_a$ than to any competing centre $c_j$.
+\end{theorem}
+\begin{proof}
+For any $x\in G_i$, expand the difference in squared distances around the centroid:
+\begin{align}
+&\lVert x-c_j\rVert^2-\lVert x-c_a\rVert^2\\
+&=\lVert\mu_i-c_j\rVert^2-\lVert\mu_i-c_a\rVert^2
++2(x-\mu_i)^\top(c_a-c_j).
+\end{align}
+By Cauchy--Schwarz and $\lVert x-\mu_i\rVert\le R_i$,
+\begin{equation}
+2(x-\mu_i)^\top(c_a-c_j)\ge -2R_i\lVert c_a-c_j\rVert.
+\end{equation}
+Combining this with the strict condition~\eqref{eq:certificate} shows that the squared-distance difference is positive. The conclusion holds for each competitor, so every member remains assigned to $c_a$.
+\end{proof}
+
+The condition is sufficient, not necessary. If it fails, the assignment may still be correct; it is simply not certified by this bound. The safe action is exact fallback for the unresolved microcluster. A certificate is tied to the centre configuration used to evaluate it and must be recomputed or otherwise validly maintained after centre changes.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.82\linewidth]{geometric_certificate_diagram.png}
+\caption{Geometric interpretation of the sufficient certificate. The radius-bounded microcluster lies entirely on the assigned centre's side of the pairwise Voronoi bisector when the centroid's squared-distance advantage exceeds the worst-case displacement term.}
+\label{fig:certificate}
+\end{figure}
+
+\section{Benchmark design}
+The campaign comprises five blocks: (A) 60 main 2D synthetic datasets, (B) 20 synthetic 10D datasets, (C) ten non-convex controls, (D) three 100,000-point scale datasets, and (E) five real datasets. Across 14 methods and five algorithm run seeds, the campaign records 6,860 method-run rows. The five run seeds are summarized within each dataset/method and are not treated as independent dataset replicates.
+
+The only confirmatory condition is the separated spherical Gaussian mixture with $N=20{,}000$, $d=2$, and $K=32$, with ten independent data seeds. Other synthetic blocks are supporting or exploratory. The real datasets are fixed instances; their repeated algorithm seeds are descriptive. Covertype is a deterministic 100,000-row sample with 54 features; its BIRCH comparisons are unavailable under the specified threshold grid because the representation collapsed to one stored/predicted CF for target $K=7$.
+
+The compared configurations include APMK-Ward, APMK-Lloyd, APMK-Adaptive and a paired Lloyd diagnostic at microcluster ratios 2 and 5; KMeans with one and ten initializations; MiniBatchKMeans; and three BIRCH variants. BIRCH threshold selection scans six fixed multipliers and selects the first feasible candidate without using labels. Its measured pipeline time includes this scan.
+
+\section{Results}
+\subsection{Confirmatory quality and time}
+In the prespecified confirmatory condition, APMK-Lloyd ratio 2 and KMeans $n_{\mathrm{init}}=10$ tied on ARI in all ten paired datasets (median difference zero; Wilcoxon $p=1$). This is observed equality, not a formal equivalence or non-inferiority result. The median paired end-to-end speedup was 2.0784 for APMK-Lloyd ratio 2; the Wilcoxon time contrast was $p=0.001953$ and the Holm-adjusted confirmatory-family value was $p_{\mathrm{adj}}=0.007812$. Thus, the supported conclusion is equal observed ARI with lower measured end-to-end time in this particular condition. KMeans with one initialization and MiniBatchKMeans were faster in many other settings.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.95\linewidth]{fig1_confirmatory_quality_runtime.png}
+\caption{Observed ARI and end-to-end runtime in the confirmatory condition. The runtime axis is logarithmic.}
+\label{fig:confirmatory}
+\end{figure}
+
+\subsection{Adaptive diagnostics}
+Adaptive refinement matched its paired Lloyd diagnostic reference exactly in 980/980 comparisons, with zero SSE difference. This equivalence concerns the matched diagnostic implementation and is not a claim of global optimality or universal equality with an external KMeans implementation.
+
+The median fraction certified was high in the main 2D and scale-100k separated blocks, but low in 10D and nearly zero in several real-data conditions. Distance-evaluation reductions were sometimes above 50--100 times, but measured end-to-end speedups were much smaller. On real datasets, the adaptive pipeline was slightly slower than its paired Lloyd reference in median for both tested ratios.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.95\linewidth]{fig3_adaptive_efficiency_by_block.png}
+\caption{Median reduction in distance evaluations compared with median end-to-end speedup. The two quantities must not be conflated.}
+\label{fig:adaptive}
+\end{figure}
+
+\subsection{Geometry and real-data controls}
+The non-convex controls do not support arbitrary-shape clustering claims. `circles` produced ARI values close to zero, while `moons` did not show a clear APMK advantage. In 10D overlapping settings, median certification was zero. In the scale-100k block, all selected methods reached median ARI 1.0 in the separated Gaussian condition, but KMeans with one initialization and MiniBatchKMeans were faster than APMK in median time.
+
+Across the five real datasets, performance varied by dataset and APMK variant. The repeated algorithm seeds are not independent dataset replicates. Covertype results are low-ARI for all selected methods, and the BIRCH variants have no feasible results under the fixed threshold grid.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.88\linewidth]{fig4_nonconvex_controls.png}
+\caption{Non-convex controls, showing the scope limitations of the centre-based pipeline.}
+\label{fig:controls}
+\end{figure}
+
+\section{Limitations and responsible interpretation}
+The benchmark supports a narrow, reproducible runtime result, not universal superiority. The adaptive certificate can avoid substantial distance work only when a high fraction of microclusters satisfy the geometric margin. It may provide little benefit when the data overlap, dimension increases, or clusters do not align with centre-based partitions. Microcluster construction and aggregation overhead remain part of pipeline runtime. The radius bound can be conservative and reduce certification frequency.
+
+The study also contains a statistical reproducibility caveat: a cross-check under SciPy 1.17.0 differed in 93 of 1,144 non-confirmatory exact p-values relative to the campaign's SciPy 1.18.1 environment. The primary confirmatory contrasts and the Holm-adjusted confirmatory p-values reproduced. Secondary inferential claims should be withheld until the exploratory tests are revalidated under the locked version.
+
+\section{Availability and reproducibility}
+The alpha release contains source-code documentation, aggregate CSV tables, publication figures, a tested reference implementation of the certificate, and scripts for regenerating explanatory animations. The local raw execution archive and machine/environment snapshots are intentionally not distributed. The benchmark reproduction commands, seeds, methods and configuration are documented in `docs/REPRODUCIBILITY.md`. The optimized production implementation remains in the repository's APMK source modules; the reference helper in this release is not a replacement for it.
+
+\section{Conclusion}
+APMK provides a microcluster-based K-means-family pipeline with a conservative geometric certificate for skipping selected point-level assignment calculations. In the prespecified separated 2D confirmatory condition, APMK-Lloyd ratio 2 tied KMeans $n_{\mathrm{init}}=10$ on observed ARI and achieved a median 2.0784-fold end-to-end speedup. Adaptive refinement exactly matched its paired Lloyd diagnostic reference in all recorded diagnostics, while the translation from distance-operation savings to total runtime depended strongly on data geometry. Negative controls and real-data variation bound the claims: APMK should be evaluated as a specialised centre-based research method rather than a universal clustering solution.
+
+\begin{thebibliography}{9}
+\bibitem{ward1963}
+J. H. Ward Jr.\newblock Hierarchical grouping to optimize an objective function.\newblock \emph{Journal of the American Statistical Association}, 58(301):236--244, 1963.\newblock doi: \href{https://doi.org/10.1080/01621459.1963.10500845}{10.1080/01621459.1963.10500845}.
+
+\bibitem{lloyd1982}
+S. P. Lloyd.\newblock Least squares quantization in PCM.\newblock \emph{IEEE Transactions on Information Theory}, 28(2):129--137, 1982.\newblock doi: \href{https://doi.org/10.1109/TIT.1982.1056489}{10.1109/TIT.1982.1056489}.
+
+\bibitem{zhang1996}
+T. Zhang, R. Ramakrishnan, and M. Livny.\newblock BIRCH: An efficient data clustering method for very large databases.\newblock In \emph{Proceedings of the 1996 ACM SIGMOD International Conference on Management of Data}, pages 103--114, 1996.\newblock doi: \href{https://doi.org/10.1145/233269.233324}{10.1145/233269.233324}.
+\end{thebibliography}
+\end{document}

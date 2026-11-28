@@ -1,0 +1,6 @@
+block,n_datasets,n_methods,n_rows,n_ok,n_infeasible_cf_cap,n_failed_or_skipped
+A · Principal 2D,60,14,4200,4200,0,0
+B · Dimensionalidad 10D,20,14,1400,1400,0,0
+C · Controles no convexos,10,14,700,700,0,0
+D · Escala 100k,3,14,210,210,0,0
+E · Datasets reales,5,14,350,335,15,0

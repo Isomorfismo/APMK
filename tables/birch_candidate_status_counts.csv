@@ -1,0 +1,43 @@
+block_label,method,status,candidate_rows
+A · Principal 2D,BIRCH-PredictCF-Ward,below_k_predicted_cf,175
+A · Principal 2D,BIRCH-PredictCF-Ward,feasible_not_selected,1325
+A · Principal 2D,BIRCH-PredictCF-Ward,selected,300
+A · Principal 2D,BIRCH-PredictCF-Ward-Lloyd,below_k_predicted_cf,175
+A · Principal 2D,BIRCH-PredictCF-Ward-Lloyd,feasible_not_selected,1325
+A · Principal 2D,BIRCH-PredictCF-Ward-Lloyd,selected,300
+A · Principal 2D,BIRCH-native,below_k_predicted_cf,175
+A · Principal 2D,BIRCH-native,feasible_not_selected,1325
+A · Principal 2D,BIRCH-native,selected,300
+B · Dimensionalidad 10D,BIRCH-PredictCF-Ward,above_stored_cf_cap,100
+B · Dimensionalidad 10D,BIRCH-PredictCF-Ward,below_k_predicted_cf,255
+B · Dimensionalidad 10D,BIRCH-PredictCF-Ward,feasible_not_selected,145
+B · Dimensionalidad 10D,BIRCH-PredictCF-Ward,selected,100
+B · Dimensionalidad 10D,BIRCH-PredictCF-Ward-Lloyd,above_stored_cf_cap,100
+B · Dimensionalidad 10D,BIRCH-PredictCF-Ward-Lloyd,below_k_predicted_cf,255
+B · Dimensionalidad 10D,BIRCH-PredictCF-Ward-Lloyd,feasible_not_selected,145
+B · Dimensionalidad 10D,BIRCH-PredictCF-Ward-Lloyd,selected,100
+B · Dimensionalidad 10D,BIRCH-native,above_stored_cf_cap,100
+B · Dimensionalidad 10D,BIRCH-native,below_k_predicted_cf,255
+B · Dimensionalidad 10D,BIRCH-native,feasible_not_selected,145
+B · Dimensionalidad 10D,BIRCH-native,selected,100
+C · Controles no convexos,BIRCH-PredictCF-Ward,below_k_predicted_cf,200
+C · Controles no convexos,BIRCH-PredictCF-Ward,feasible_not_selected,50
+C · Controles no convexos,BIRCH-PredictCF-Ward,selected,50
+C · Controles no convexos,BIRCH-PredictCF-Ward-Lloyd,below_k_predicted_cf,200
+C · Controles no convexos,BIRCH-PredictCF-Ward-Lloyd,feasible_not_selected,50
+C · Controles no convexos,BIRCH-PredictCF-Ward-Lloyd,selected,50
+C · Controles no convexos,BIRCH-native,below_k_predicted_cf,200
+C · Controles no convexos,BIRCH-native,feasible_not_selected,50
+C · Controles no convexos,BIRCH-native,selected,50
+D · Escala 100k,BIRCH-PredictCF-Ward,feasible_not_selected,75
+D · Escala 100k,BIRCH-PredictCF-Ward,selected,15
+D · Escala 100k,BIRCH-PredictCF-Ward-Lloyd,feasible_not_selected,75
+D · Escala 100k,BIRCH-PredictCF-Ward-Lloyd,selected,15
+D · Escala 100k,BIRCH-native,feasible_not_selected,75
+D · Escala 100k,BIRCH-native,selected,15
+E · Datasets reales,BIRCH-PredictCF-Ward,below_k_predicted_cf,130
+E · Datasets reales,BIRCH-PredictCF-Ward,selected,20
+E · Datasets reales,BIRCH-PredictCF-Ward-Lloyd,below_k_predicted_cf,130
+E · Datasets reales,BIRCH-PredictCF-Ward-Lloyd,selected,20
+E · Datasets reales,BIRCH-native,below_k_predicted_cf,130
+E · Datasets reales,BIRCH-native,selected,20

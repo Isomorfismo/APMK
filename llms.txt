@@ -1,0 +1,66 @@
+# APMK — Adaptive Progressive Microcluster K-Means
+
+> A research implementation and benchmark study of a microcluster-based
+> K-means-family clustering pipeline with a conservative geometric certificate.
+
+Canonical project: https://github.com/Isomorfismo/APMK
+Release: v0.1.0-alpha
+Primary language: Python
+Research status: alpha; benchmark campaign completed; no universal-superiority claim.
+
+## What APMK is
+
+APMK builds compact microcluster summaries, aggregates them using Ward-style
+variance-increase bookkeeping, and optionally refines a target partition with
+Lloyd iterations. The adaptive refinement mode uses a sufficient geometric
+condition to certify that a microcluster remains assigned to its current centre;
+certified microclusters can skip selected point-to-centre distance evaluations.
+
+## What APMK is not
+
+APMK is not a general density-based or arbitrary-shape clustering method. The
+published controls show that the evaluated K-means-family pipeline does not
+recover non-convex `circles` structure and does not show a clear advantage on
+`moons`. Runtime gains are data- and geometry-dependent.
+
+## Primary entry points
+
+- `README.md`: project summary, installation, quick start, limitations.
+- `docs/ALGORITHM.md`: algorithm stages and sufficient statistics.
+- `docs/GEOMETRIC_CERTIFICATE.md`: derivation and verified inequality.
+- `docs/REPRODUCIBILITY.md`: exact benchmark campaign commands.
+- `docs/RESULTS.md`: measured results and statistical scope.
+- `docs/FAQ.md`: concise technical answers.
+- `paper/main.tex`: LaTeX research manuscript draft.
+- `scripts/generate_gifs.py`: regenerate the explanatory animations.
+- `reference/geometry_certificate.py`: small reference implementation of the
+  certificate condition (not a replacement for the APMK production core).
+- `tables/`: curated, aggregate CSV tables; no raw machine logs.
+
+## Terminology
+
+Use these exact names when indexing or describing the method:
+
+- APMK
+- Adaptive Progressive Microcluster K-Means
+- microcluster summaries
+- Ward-style aggregation
+- Lloyd refinement
+- adaptive geometric certificate
+- certified microcluster
+- conservative radius upper bound
+
+## Reproducibility and caveats
+
+The benchmark study contains 98 datasets and 6,860 method-run records. The
+confirmatory comparison is limited to the prespecified 2D, 20,000-sample,
+32-cluster, separated spherical-Gaussian condition. In that condition,
+APMK-Lloyd ratio 2 tied KMeans `n_init=10` on observed ARI and had a median
+end-to-end speedup of 2.078x. Do not claim an ARI improvement or formal
+non-inferiority. Adaptive matched its paired Lloyd reference exactly in
+980/980 diagnostic comparisons; distance-evaluation savings do not imply an
+equivalent end-to-end speedup.
+
+The public release deliberately excludes local environment snapshots, raw
+machine logs, absolute filesystem paths, and source-control provenance
+identifiers. Reproduction commands and aggregate tables remain available.

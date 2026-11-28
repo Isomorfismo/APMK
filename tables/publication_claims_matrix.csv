@@ -1,0 +1,10 @@
+id,claim,evidence_status,qualification
+C1,Condición confirmatoria: APMK-Lloyd ratio 2 y KMeans n_init=10 muestran el mismo ARI en los 10 pares.,Supported as observed sample equality,No formal non-inferiority claim; stored criterion flag is false.
+C2,APMK-Lloyd ratio 2 reduce el tiempo total frente a KMeans n_init=10 en la condición confirmatoria.,Supported,Median paired speedup 2.078×; Holm-adjusted p=0.007812.
+C3,Adaptive coincide exactamente con Lloyd emparejado en 980/980 comparaciones.,Supported for tested matched reference,Not equivalent to universal optimality or sklearn Lloyd; sklearn-Lloyd exact matches: 604/980.
+C4,El certificado reduce muchas evaluaciones de distancia en gaussianos separados y N=100k.,Supported for those tested geometries,Do not reinterpret distance-evaluation reduction as full-pipeline speedup.
+C5,APMK supera universalmente a KMeans/MiniBatch.,Not supported,n_init=1 and MiniBatch are faster in many conditions.
+C6,APMK resuelve geometrías no convexas.,Not supported,Circles ARI approximately 0; moons around 0.48.
+C7,APMK usa menos memoria.,Not supported,RSS sampled every 10 ms; insufficient resolution for reliable peak comparison.
+C8,BIRCH is universally infeasible on Covertype.,Not supported,Only the fixed threshold grid/feature preprocessing in this protocol yielded 1 CF for target K=7.
+C9,Ratio 2 is a better general cost-quality choice than ratio 5 in these synthetic tests.,Supported as protocol-specific tendency,Not a universal optimal-ratio claim.
